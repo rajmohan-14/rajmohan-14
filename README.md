@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-I’m a **Computer Science undergraduate** passionate about building **scalable backend systems**, clean APIs, and real-world web applications.  
+I’m a **Information Science undergraduate** passionate about building **scalable backend systems**, clean APIs, and real-world web applications.  
 I enjoy working with **Python & Django**, databases, and modern developer tools. I actively practice **DSA**, explore **system design basics**, and contribute to projects to sharpen my engineering skills.
 
 - 🔭 Currently working on **Django & Full-Stack projects**

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Raj Mohan — Backend &amp; AI Engineer</title>
+  <desc id="d">An event travelling through a pipeline: API, Kafka, workers, LLM, alerts.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .name { font: 700 64px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .role { font: 600 28px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: url(#accent); }
+      .tag  { font: 500 21px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #94a3b8; }
+      .node { fill: #0f172a; stroke: #334155; stroke-width: 1.5; }
+      .label { font: 600 18px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #e2e8f0; text-anchor: middle; }
+      .wire { stroke: #334155; stroke-width: 2; fill: none; }
+      .event { fill: #38bdf8; }
+      .travel { animation: travel 5.5s cubic-bezier(.45,0,.55,1) infinite; }
+      .ping { animation: ping 5.5s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes travel {
+        0%   { transform: translateX(0);    opacity: 0; }
+        6%   { opacity: 1; }
+        88%  { transform: translateX(476px); opacity: 1; }
+        100% { transform: translateX(476px); opacity: 0; }
+      }
+      @keyframes ping {
+        0%, 84% { opacity: 0; transform: scale(0.6); }
+        90%     { opacity: 0.9; }
+        100%    { opacity: 0; transform: scale(1.8); }
+      }
+      @media (prefers-reduced-motion: reduce) { .travel, .ping { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glow)"/>
+
+  <!-- identity -->
+  <text x="64" y="150" class="name">Raj Mohan</text>
+  <text x="66" y="196" class="role">Backend &amp; AI Engineer</text>
+  <text x="66" y="240" class="tag">Kafka · FastAPI · Django · Celery · LLMs</text>
+  <rect x="66" y="268" width="72" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- pipeline: API → Kafka → Workers → LLM → Alerts -->
+  <path class="wire" d="M627 170 H1103"/>
+  <g>
+    <rect class="node" x="587" y="146" width="80" height="48" rx="10"/>
+    <text class="label" x="627" y="176">API</text>
+    <rect class="node" x="691" y="146" width="96" height="48" rx="10"/>
+    <text class="label" x="739" y="176">Kafka</text>
+    <rect class="node" x="811" y="146" width="104" height="48" rx="10"/>
+    <text class="label" x="863" y="176">Workers</text>
+    <rect class="node" x="939" y="146" width="80" height="48" rx="10"/>
+    <text class="label" x="979" y="176">LLM</text>
+    <rect class="node" x="1043" y="146" width="120" height="48" rx="10" stroke="#38bdf8"/>
+    <text class="label" x="1103" y="176" style="fill:#38bdf8">alerts</text>
+  </g>
+  <text x="587" y="128" class="tag" style="font-size:15px">an event, end to end</text>
+
+  <path d="M627 214 H1103" stroke="#1e293b" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- the travelling event -->
+  <g class="travel">
+    <circle class="event" cx="627" cy="214" r="6"/>
+  </g>
+  <circle class="ping" cx="1103" cy="214" r="10" fill="none" stroke="#38bdf8" stroke-width="2"/>
+</svg>

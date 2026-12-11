@@ -1,8 +1,6 @@
 <div align="center">
 
-# Raj Mohan
-
-**Backend & AI Engineer** · Python · Event-driven systems · LLM-powered services
+<img src="assets/banner.svg" alt="Raj Mohan — Backend & AI Engineer. An event travelling through API, Kafka, workers, LLM and alerts." width="100%" />
 
 <a href="https://www.linkedin.com/in/rajmohan14"><img src="https://img.shields.io/badge/LinkedIn-rajmohan14-1f2937?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://rajmohan14.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rajmohan14.vercel.app-1f2937?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -30,6 +28,19 @@ I like building the parts of a backend that do the heavy lifting: event pipeline
 - An LLM classifies each event as critical, warning or info; events are embedded with SentenceTransformers into FAISS and can be queried in plain English through a RAG endpoint.
 - JWT access/refresh tokens with role-based access, async SQLAlchemy 2.0 on PostgreSQL, Celery + Redis for emails and an hourly AI digest via Celery Beat.
 - Six supporting services run under Docker Compose, with Prometheus metrics and Grafana dashboards.
+
+```mermaid
+flowchart LR
+    C([Client]) -->|JWT| A[FastAPI]
+    A -->|publish| K[(Kafka<br/>user-events)]
+    K --> W[Consumer worker]
+    W -->|classify severity| L[Groq LLM]
+    W -->|embed| F[(FAISS)]
+    W --> Q[Celery + Redis<br/>emails · hourly digest]
+    A -->|RAG question| F
+    A --> P[(PostgreSQL)]
+    A -.->|/metrics| M[Prometheus → Grafana]
+```
 
 ### [Exam Integrity Monitor](https://github.com/rajmohan-14/exam-integrity-monitor) — real-time proctoring
 `Django` `Django Channels` `WebSockets` `Daphne` `Celery` `Redis` `ReportLab`
@@ -72,10 +83,19 @@ I like building the parts of a backend that do the heavy lifting: event pipeline
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rajmohan-14&theme=transparent" height="165" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rajmohan-14&theme=transparent" height="165" alt="Top languages by commit" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rajmohan-14&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rajmohan-14&theme=github" height="165" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rajmohan-14&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rajmohan-14&theme=github" height="165" alt="Top languages by commit" />
+</picture>
 
-<img src="https://streak-stats.demolab.com?user=rajmohan-14&hide_border=true&background=00000000&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=6b7280&dates=6b7280&currStreakNum=6b7280&sideNums=6b7280&stroke=e5e7eb" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rajmohan-14&theme=github-dark-blue&hide_border=true&background=0D1117" />
+  <img src="https://streak-stats.demolab.com?user=rajmohan-14&hide_border=true&ring=6366F1&fire=38BDF8&currStreakLabel=6366F1" alt="Contribution streak" />
+</picture>
 
 <sub>Language chart is based on commits to my public repositories.</sub>
 

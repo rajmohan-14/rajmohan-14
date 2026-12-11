@@ -72,12 +72,12 @@ I like building the parts of a backend that do the heavy lifting: event pipeline
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rajmohan-14&show_icons=true&hide_border=true&theme=transparent&title_color=2563eb&icon_color=2563eb&text_color=6b7280" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajmohan-14&layout=compact&hide_border=true&theme=transparent&title_color=2563eb&text_color=6b7280&langs_count=6" height="165" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rajmohan-14&theme=transparent" height="165" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rajmohan-14&theme=transparent" height="165" alt="Top languages by commit" />
 
 <img src="https://streak-stats.demolab.com?user=rajmohan-14&hide_border=true&background=00000000&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=6b7280&dates=6b7280&currStreakNum=6b7280&sideNums=6b7280&stroke=e5e7eb" alt="Contribution streak" />
 
-<sub>Language breakdown covers my public, non-forked repositories.</sub>
+<sub>Language chart is based on commits to my public repositories.</sub>
 
 </div>
 

@@ -1,126 +1,94 @@
-<h1 align="center">Hi 👋, I'm Raj Mohan</h1>
-<h3 align="center">Backend & Full-Stack Developer | CS Undergraduate | Open-Source Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/rajmohan-14">
-    <img src="https://komarev.com/ghpvc/?username=rajmohan-14&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
-</p>
+# Raj Mohan
 
-<p align="center">
-  <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Backend+Developer+with+Django;Full-Stack+Web+Development;Problem+Solving+%7C+DSA;Always+Learning+New+Things&center=true&width=550&height=45">
-  </a>
-</p>
+**Backend & AI Engineer** · Python · Event-driven systems · LLM-powered services
+
+<a href="https://www.linkedin.com/in/rajmohan14"><img src="https://img.shields.io/badge/LinkedIn-rajmohan14-1f2937?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://rajmohan14.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rajmohan14.vercel.app-1f2937?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:rajmohan14k@gmail.com"><img src="https://img.shields.io/badge/Email-rajmohan14k%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+I like building the parts of a backend that do the heavy lifting: event pipelines on Kafka, async APIs in FastAPI and Django, background workers on Celery and Redis, and LLM features grounded in real application data.
 
-I’m a **Information Science undergraduate** passionate about building **scalable backend systems**, clean APIs, and real-world web applications.  
-I enjoy working with **Python & Django**, databases, and modern developer tools. I actively practice **DSA**, explore **system design basics**, and contribute to projects to sharpen my engineering skills.
-
-- 🔭 Currently working on **Django & Full-Stack projects**
-- 🌱 Learning **advanced backend patterns, REST APIs & Docker**
-- 💬 Ask me about **Python, Django, Databases, Git**
-- ⚡ Fun fact: I prefer understanding problems from **brute-force → optimized**
+- Final-year B.E. in Information Science & Engineering at **SJB Institute of Technology, Bengaluru** (2027)
+- **2× state-level hackathon winner** — CodeCarnage 2025 and Axiom 2025
+- Contributor to open source: merged fix in [**potpie-ai/potpie**](https://github.com/potpie-ai/potpie/pull/1133)
+- Looking for **backend / applied AI internships** from January 2027
 
 ---
 
-## 🔥 GitHub Streak
+## Featured projects
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajmohan-14&theme=algolia" />
+### [PulseAI](https://github.com/rajmohan-14/pulseai) — AI-integrated, event-driven backend
+`FastAPI` `Apache Kafka` `PostgreSQL` `Redis` `Celery` `FAISS` `Groq (Llama 3)` `Docker` `Prometheus` `Grafana`
+
+- Every user action is published to Kafka and processed by a consumer worker, so the API never blocks on downstream work.
+- An LLM classifies each event as critical, warning or info; events are embedded with SentenceTransformers into FAISS and can be queried in plain English through a RAG endpoint.
+- JWT access/refresh tokens with role-based access, async SQLAlchemy 2.0 on PostgreSQL, Celery + Redis for emails and an hourly AI digest via Celery Beat.
+- Six supporting services run under Docker Compose, with Prometheus metrics and Grafana dashboards.
+
+### [Exam Integrity Monitor](https://github.com/rajmohan-14/exam-integrity-monitor) — real-time proctoring
+`Django` `Django Channels` `WebSockets` `Daphne` `Celery` `Redis` `ReportLab`
+
+- Streams browser events (tab switches, copy/paste, focus loss) over WebSockets and updates a per-session trust score live.
+- Flags a session when the score drops below the examiner's threshold and sends an alert through a Celery task.
+- Live examiner dashboard, Student/Examiner roles, webcam snapshots, per-student PDF integrity reports and scheduled auto-submission of expired exams.
+
+### [URL Shortener](https://github.com/rajmohan-14/url-shortener) — small service, real design choices
+`FastAPI` `PostgreSQL` `Redis` `SQLAlchemy`
+
+- Snowflake-style ID generator (timestamp, machine and sequence bits) for collision-free short codes.
+- Redis read-through cache with a TTL that degrades gracefully to the database if Redis is unavailable.
+
+### [Travel Itinerary Planner](https://github.com/rajmohan-14/Travel-itinerary) — trip planning web app
+`Django` `OpenWeatherMap API` `Geoapify API`
+
+- Email OTP login, trip creation and a trip dashboard.
+- Pulls live weather, nearby attractions, hotels and travel distance for each destination from external APIs.
+
+---
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,redis,kafka,docker,githubactions,prometheus,grafana,git&theme=dark" alt="Tech stack icons" />
 </p>
 
----
-
-## 🛠️ Tech Stack
-
-### 👉 Programming Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-14354C?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
-</p>
+| Area | Tools |
+| --- | --- |
+| **Languages** | Python, SQL, C++, Java, JavaScript, HTML/CSS |
+| **Backend** | FastAPI, Django, Django REST Framework, Django Channels, Celery, SQLAlchemy (async), Pydantic, REST APIs, WebSockets, JWT / RBAC |
+| **Data & messaging** | PostgreSQL, Redis, Apache Kafka, MySQL, MongoDB, SQLite |
+| **AI / LLM** | LLM integration (Groq, Llama 3), RAG, FAISS, SentenceTransformers, semantic search, NumPy, Pandas |
+| **DevOps & tooling** | Docker, Docker Compose, GitHub Actions, Prometheus, Grafana, Git, Postman |
 
 ---
 
-### 👉 Backend & Frameworks
-<p align="left">
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat"/>
-</p>
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=rajmohan-14&show_icons=true&hide_border=true&theme=transparent&title_color=2563eb&icon_color=2563eb&text_color=6b7280" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajmohan-14&layout=compact&hide_border=true&theme=transparent&title_color=2563eb&text_color=6b7280&langs_count=6" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=rajmohan-14&hide_border=true&background=00000000&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=6b7280&dates=6b7280&currStreakNum=6b7280&sideNums=6b7280&stroke=e5e7eb" alt="Contribution streak" />
+
+<sub>Language breakdown covers my public, non-forked repositories.</sub>
+
+</div>
 
 ---
 
-### 👉 Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white"/>
-</p>
+## Certifications
+
+- **AWS Cloud Technical Essentials** — Amazon Web Services (Coursera), April 2026 · [verify](https://coursera.org/verify/6MRYJECK3Q2Z)
 
 ---
 
-### 👉 Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-</p>
-
----
-
-### 👉 Data & Libraries
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-</p>
-
----
-
-### 👉 Tools & DevOps
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rajmohan-14&show_icons=true&theme=algolia" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajmohan-14&layout=compact&theme=algolia" height="180"/>
-</p>
-
-> **Note:** Top languages reflect public repositories and not overall expertise.
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajmohan-14&theme=react-dark"/>
-</p>
-
----
-
-## 🤝 Let’s Connect
-
-<p align="center">
-  <a href="https://github.com/rajmohan-14">
-    <img src="https://img.icons8.com/bubbles/50/github.png"/>
-  </a>
-  <a href="https://linkedin.com/in/www.linkedin.com/in/raj-mohan-6ab102287">
-    <img src="https://img.icons8.com/bubbles/50/linkedin.png"/>
-  </a>
-  <a href="mailto:singhkeshu88@gmail.com">
-    <img src="https://img.icons8.com/bubbles/50/gmail.png"/>
-  </a>
-</p>
-
----
-
-⭐ *If you like my work, consider starring my repositories!*
+<div align="center">
+<sub>Open to backend and applied AI internships — the quickest way to reach me is <a href="mailto:rajmohan14k@gmail.com">rajmohan14k@gmail.com</a>.</sub>
+</div>
